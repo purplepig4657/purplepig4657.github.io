@@ -83,5 +83,7 @@ awards:
 #   date: 2021
 
 teaching:
-- name: "TA: Implem. & Accel. ML (CSED510, AIGS510)"
+- name: "TA: Implem. & Accel. ML (CSED510, AIGS510; POSTECH)"
   date: Spring 2026
+- name: "Tutor: Introduction to Programming Languages (CNU)"
+  date: Spring 2024
